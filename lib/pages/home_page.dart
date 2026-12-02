@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/adapters.dart';
+import 'package:note_app_with_hive/l10n/app_localization.dart';
 
 class HomePage extends StatefulWidget {
   @override
@@ -9,8 +10,9 @@ class HomePage extends StatefulWidget {
 class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!.homePage;
     return Scaffold(
-      appBar: AppBar(title: Text("Home Page")),
+      appBar: AppBar(title: Text(l10n)),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
@@ -29,8 +31,8 @@ class _HomePageState extends State<HomePage> {
               MaterialButton(
                 onPressed: () {
                   final box = Hive.box("test");
-                  box.get("name");
-                  box.get("age");
+                  String UserName = box.get("name");
+                  print(UserName);
                 },
                 color: Colors.blueGrey,
                 child: Text("read"),
