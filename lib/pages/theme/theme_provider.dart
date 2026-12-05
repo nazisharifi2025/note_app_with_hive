@@ -27,4 +27,12 @@ class ThemeProvider extends ChangeNotifier {
   //   }
   //   notifyListeners();
   // }
+  // void toggelTheme() {
+  //   if (_themeData == lightMode) {
+  //     _themeData = darkMode;
+  //   } else {
+  //     _themeData = lightMode;
+  //   }
+  //   notifyListeners();
+  // }
 }
