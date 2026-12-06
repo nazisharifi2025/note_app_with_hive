@@ -57,24 +57,41 @@ class _CreateNoteState extends State<CreateNote> {
                         },
                       ),
                       SizedBox(height: 20),
-                      TextFormField(
-                        controller: content,
-                        //  expands: true,
-                        // maxLength: null,
-                        // minLines: null,
-                        decoration: InputDecoration(
-                          enabledBorder: UnderlineInputBorder(),
-                          hintText: l10n.createNoteContent,
+                      Container(
+                        height: 300,
+                        child: TextFormField(
+                          controller: content,
+                          expands: true,
+                          minLines: null,
+                          maxLines: null,
+                          textAlignVertical: TextAlignVertical.top,
+                          decoration: InputDecoration(
+                            hintText: l10n.createNoteContent,
+                            border: OutlineInputBorder(),
+                          ),
                         ),
-                        validator: (value) {
-                          if (value!.length == 0 && value.isEmpty) {
-                            return "Content is Required";
-                          }
-                          if (value.length < 3) {
-                            return "Content Mast be At leat 3 Chars";
-                          }
-                        },
                       ),
+                      // TextFormField(
+                      //   controller: content,
+
+                      //   minLines: 5,
+                      //   maxLines: 10,
+                      //   //  expands: true,
+                      //   // maxLength: null,
+                      //   // minLines: null,
+                      //   decoration: InputDecoration(
+                      //     enabledBorder: UnderlineInputBorder(),
+                      //     hintText: l10n.createNoteContent,
+                      //   ),
+                      //   validator: (value) {
+                      //     if (value!.length == 0 && value.isEmpty) {
+                      //       return "Content is Required";
+                      //     }
+                      //     if (value.length < 3) {
+                      //       return "Content Mast be At leat 3 Chars";
+                      //     }
+                      //   },
+                      // ),
                     ],
                   ),
                 ),
