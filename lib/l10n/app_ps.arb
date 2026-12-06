@@ -1,5 +1,9 @@
 {
     "@@locale" : "ps",
-    "homePage" : "سلام دا کور ده"
+    "homePage" : "سلام دا کور ده",
+    "createNoteAppbar": "نوی یاد داشت جور کلی",
+    "createNoteTitle": "سرلیک",
+    "createNoteContent": "منخپانکه",
+    "createNoteSave": "ذخیره"
 
 }

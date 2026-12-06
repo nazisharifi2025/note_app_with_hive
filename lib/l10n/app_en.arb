@@ -1,5 +1,9 @@
 {
     "@@locale" : "en",
-    "homePage" : "Hi wellcom To home"
+    "homePage" : "Hi wellcom To home",
+    "createNoteAppbar": "Create New Note",
+    "createNoteTitle": "Title",
+    "createNoteContent": "Content",
+    "createNoteSave": "Save"
 
 }

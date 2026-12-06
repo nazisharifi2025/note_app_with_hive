@@ -3,12 +3,19 @@ import 'package:note_app_with_hive/l10n/app_localization.dart';
 import 'package:note_app_with_hive/pages/home_page.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:note_app_with_hive/pages/theme/theme_provider.dart';
+import 'package:provider/provider.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Hive.initFlutter();
   await Hive.openBox("test");
-  runApp(MyApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: ((context) => ThemeProvider()),
+      child: MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {

@@ -11,4 +11,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homePage => 'Hi wellcom To home';
+
+  @override
+  String get createNoteAppbar => 'Create New Note';
+
+  @override
+  String get createNoteTitle => 'Title';
+
+  @override
+  String get createNoteContent => 'Content';
+
+  @override
+  String get createNoteSave => 'Save';
 }

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/adapters.dart';
 import 'package:note_app_with_hive/l10n/app_localization.dart';
+import 'package:note_app_with_hive/pages/create_note.dart';
 
 class HomePage extends StatefulWidget {
   @override
@@ -48,6 +49,15 @@ class _HomePageState extends State<HomePage> {
             ],
           ),
         ],
+      ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => CreateNote()),
+          );
+        },
+        child: Icon(Icons.add_outlined),
       ),
     );
   }

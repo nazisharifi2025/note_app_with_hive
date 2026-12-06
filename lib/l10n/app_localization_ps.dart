@@ -11,4 +11,16 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String get homePage => 'سلام دا کور ده';
+
+  @override
+  String get createNoteAppbar => 'نوی یاد داشت جور کلی';
+
+  @override
+  String get createNoteTitle => 'سرلیک';
+
+  @override
+  String get createNoteContent => 'منخپانکه';
+
+  @override
+  String get createNoteSave => 'ذخیره';
 }
