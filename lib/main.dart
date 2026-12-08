@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:note_app_with_hive/l10n/app_localization.dart';
+import 'package:note_app_with_hive/models/note.dart';
 import 'package:note_app_with_hive/pages/home_page.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -9,7 +10,10 @@ import 'package:provider/provider.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Hive.initFlutter();
-  await Hive.openBox("test");
+  await Hive.openBox("notes");
+
+  Hive.registerAdapter(NoteAdapter());
+  await Hive.openBox<Note>("notes");
   runApp(
     ChangeNotifierProvider(
       create: ((context) => ThemeProvider()),

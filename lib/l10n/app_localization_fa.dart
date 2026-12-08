@@ -10,7 +10,13 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
-  String get homePage => 'سلام به خانه خوش آمدید';
+  String get homePageappBar => 'سلام به خانه خوش آمدید';
+
+  @override
+  String get homePageTitle => 'نوت ها';
+
+  @override
+  String get homePageDescription => 'نوت ها بر اساس اولویت بندی';
 
   @override
   String get createNoteAppbar => 'یاد داشت جدید';

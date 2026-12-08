@@ -1,9 +1,11 @@
 {
     "@@locale" : "ps",
-    "homePage" : "سلام دا کور ده",
-    "createNoteAppbar": "نوی یاد داشت جور کلی",
-    "createNoteTitle": "سرلیک",
-    "createNoteContent": "منخپانکه",
-    "createNoteSave": "ذخیره"
+      "homePageappBar": "سلام، کور ته ښه راغلاست",
+  "homePageTitle": "یادښتونه",
+  "homePageDescription": "یادښتونه د لومړیتوب له مخې",
+  "createNoteAppbar": "نوی یادښت جوړ کړئ",
+  "createNoteTitle": "سرلیک",
+  "createNoteContent": "خپل یادښت ولیکئ",
+  "createNoteSave": "ذخیره کول"
 
 }

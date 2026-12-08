@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/adapters.dart';
 import 'package:note_app_with_hive/l10n/app_localization.dart';
+import 'package:note_app_with_hive/models/note.dart';
 import 'package:note_app_with_hive/pages/create_note.dart';
 
 class HomePage extends StatefulWidget {
@@ -9,44 +10,44 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
+  final box = Hive.box<Note>("notes");
+  late List<Note> allNotes;
+  @override
+  void initState() {
+    super.initState();
+    setState(() {
+      allNotes = box.values.toList();
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!.homePage;
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n)),
+      appBar: AppBar(
+        foregroundColor: Colors.white,
+        backgroundColor: Colors.deepPurple,
+        title: Text(l10n!.homePageappBar),
+      ),
       body: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+        mainAxisAlignment: MainAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-            children: [
-              MaterialButton(
-                onPressed: () {
-                  final box = Hive.box("test");
-                  box.put("name", "Nazi");
-                  box.put("age", 20);
-                },
-                color: Colors.blueGrey,
-                child: Text("Write"),
+          Text(l10n.homePageTitle),
+          Text(l10n.homePageDescription),
+          Expanded(
+            child: GridView.builder(
+              itemCount: allNotes.length,
+              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                crossAxisCount: 2,
+                crossAxisSpacing: 5,
+                mainAxisSpacing: 5,
               ),
-              MaterialButton(
-                onPressed: () {
-                  final box = Hive.box("test");
-                  String UserName = box.get("name");
-                  print(UserName);
-                },
-                color: Colors.blueGrey,
-                child: Text("read"),
-              ),
-              MaterialButton(
-                onPressed: () {
-                  final box = Hive.box("test");
-                  box.delete("age");
-                },
-                color: Colors.blueGrey,
-                child: Text("delete"),
-              ),
-            ],
+              itemBuilder: ((context, index) {
+                final currentNote = allNotes[index];
+                return Card(child: Column(children: [Text("")]));
+              }),
+            ),
           ),
         ],
       ),

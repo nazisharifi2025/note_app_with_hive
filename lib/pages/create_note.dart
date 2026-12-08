@@ -14,10 +14,12 @@ class _CreateNoteState extends State<CreateNote> {
   TextEditingController content = TextEditingController();
   void HandelSave() {
     if (_formKey.currentState!.validate()) {
-      final Box = Hive.box("test");
+      final Box = Hive.box<Note>("notes");
       Box.add(
         Note(title: title.text, Content: content.text, Compleated: false),
       );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text("a note added seccesffuli")));
     }
   }
 
@@ -27,7 +29,14 @@ class _CreateNoteState extends State<CreateNote> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n!.createNoteAppbar),
-        actions: [MaterialButton(onPressed: () {}, child: Icon(Icons.check))],
+        actions: [
+          MaterialButton(
+            onPressed: () {
+              HandelSave();
+            },
+            child: Icon(Icons.check),
+          ),
+        ],
       ),
       body: SingleChildScrollView(
         child: Padding(

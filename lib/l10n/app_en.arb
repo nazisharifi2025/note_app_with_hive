@@ -1,6 +1,8 @@
 {
     "@@locale" : "en",
-    "homePage" : "Hi wellcom To home",
+    "homePageappBar" : "Hi, wellcom to Home Page",
+    "homePageTitle" : "All Notes",
+    "homePageDescription" : "Notes based on their priority",
     "createNoteAppbar": "Create New Note",
     "createNoteTitle": "Title",
     "createNoteContent": "Content",

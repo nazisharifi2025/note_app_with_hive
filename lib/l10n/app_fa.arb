@@ -1,6 +1,8 @@
 {
     "@@locale" : "fa",
-    "homePage" : "سلام به خانه خوش آمدید",
+    "homePageappBar" : "سلام به خانه خوش آمدید",
+    "homePageTitle" : "نوت ها",
+    "homePageDescription" : "نوت ها بر اساس اولویت بندی",
     "createNoteAppbar": "یاد داشت جدید",
     "createNoteTitle": "عنوان",
     "createNoteContent": "محتوا",

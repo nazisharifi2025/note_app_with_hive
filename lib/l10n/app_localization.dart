@@ -100,11 +100,23 @@ abstract class AppLocalizations {
     Locale('ps'),
   ];
 
-  /// No description provided for @homePage.
+  /// No description provided for @homePageappBar.
   ///
   /// In en, this message translates to:
-  /// **'Hi wellcom To home'**
-  String get homePage;
+  /// **'Hi, wellcom to Home Page'**
+  String get homePageappBar;
+
+  /// No description provided for @homePageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All Notes'**
+  String get homePageTitle;
+
+  /// No description provided for @homePageDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes based on their priority'**
+  String get homePageDescription;
 
   /// No description provided for @createNoteAppbar.
   ///
