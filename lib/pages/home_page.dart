@@ -39,13 +39,45 @@ class _HomePageState extends State<HomePage> {
             child: GridView.builder(
               itemCount: allNotes.length,
               gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                mainAxisExtent: 120,
                 crossAxisCount: 2,
                 crossAxisSpacing: 5,
                 mainAxisSpacing: 5,
               ),
               itemBuilder: ((context, index) {
                 final currentNote = allNotes[index];
-                return Card(child: Column(children: [Text("")]));
+                return Container(
+                  width: double.infinity,
+                  height: 40,
+                  decoration: BoxDecoration(
+                    color: Theme.of(context).colorScheme.secondary,
+                    border: Border.all(
+                      color: currentNote.Compleated ? Colors.green : Colors.red,
+                      width: 2,
+                    ),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(8.0),
+                    child: Column(
+                      children: [
+                        Text(
+                          currentNote.title,
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontSize: 22,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                        SizedBox(height: 8),
+                        Text(
+                          currentNote.Content,
+                          style: TextStyle(overflow: TextOverflow.ellipsis),
+                        ),
+                      ],
+                    ),
+                  ),
+                );
               }),
             ),
           ),
