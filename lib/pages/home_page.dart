@@ -5,6 +5,8 @@ import 'package:note_app_with_hive/models/note.dart';
 import 'package:note_app_with_hive/pages/create_note.dart';
 
 class HomePage extends StatefulWidget {
+  const HomePage({super.key});
+
   @override
   State<StatefulWidget> createState() => _HomePageState();
 }
@@ -37,7 +39,11 @@ class _HomePageState extends State<HomePage> {
           children: [
             Text(
               l10n.homePageTitle,
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
+              style: TextStyle(
+                fontSize: 20,
+                overflow: TextOverflow.ellipsis,
+                fontWeight: FontWeight.w800,
+              ),
             ),
             Text(l10n.homePageDescription),
             SizedBox(height: 25),
