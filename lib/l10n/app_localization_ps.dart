@@ -19,6 +19,24 @@ class AppLocalizationsPs extends AppLocalizations {
   String get homePageDescription => 'یادښتونه د لومړیتوب له مخې';
 
   @override
+  String get drowerHeader => 'یادښتونه';
+
+  @override
+  String get drowerHome => 'کورپاڼه';
+
+  @override
+  String get drowerCreate => 'نوی یادښت جوړول';
+
+  @override
+  String get drowerManage => 'د یادښتونو مدیریت';
+
+  @override
+  String get drowerTheme => 'بڼه';
+
+  @override
+  String get drowerLanguage => 'ژبه';
+
+  @override
   String get createNoteAppbar => 'نوی یادښت جوړ کړئ';
 
   @override

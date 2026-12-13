@@ -19,6 +19,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homePageDescription => 'Notes based on their priority';
 
   @override
+  String get drowerHeader => 'Notes';
+
+  @override
+  String get drowerHome => 'Home page';
+
+  @override
+  String get drowerCreate => 'Create Note';
+
+  @override
+  String get drowerManage => 'Mange Note';
+
+  @override
+  String get drowerTheme => 'Theme';
+
+  @override
+  String get drowerLanguage => 'Language';
+
+  @override
   String get createNoteAppbar => 'Create New Note';
 
   @override

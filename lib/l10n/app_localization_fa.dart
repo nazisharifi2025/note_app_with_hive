@@ -19,6 +19,24 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homePageDescription => 'نوت ها بر اساس اولویت بندی';
 
   @override
+  String get drowerHeader => 'یادداشت‌ها';
+
+  @override
+  String get drowerHome => 'صفحه اصلی';
+
+  @override
+  String get drowerCreate => 'ایجاد یادداشت';
+
+  @override
+  String get drowerManage => 'مدیریت یادداشت‌ها';
+
+  @override
+  String get drowerTheme => 'قالب';
+
+  @override
+  String get drowerLanguage => 'زبان';
+
+  @override
   String get createNoteAppbar => 'یاد داشت جدید';
 
   @override

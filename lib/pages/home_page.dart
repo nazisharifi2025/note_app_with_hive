@@ -31,6 +31,62 @@ class _HomePageState extends State<HomePage> {
         backgroundColor: Colors.deepPurple,
         title: Text(l10n!.homePageappBar),
       ),
+      drawer: Drawer(
+        child: Column(
+          children: [
+            Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [DrawerHeader(child: Text(l10n.drowerHeader))],
+            ),
+            Column(
+              mainAxisAlignment: MainAxisAlignment.start,
+              children: [
+                ListTile(
+                  title: Text(l10n.drowerHome),
+                  leading: Icon(Icons.home),
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                ),
+                SizedBox(height: 8),
+                ListTile(
+                  title: Text(l10n.drowerCreate),
+                  leading: Icon(Icons.note_add),
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                ),
+                SizedBox(height: 8),
+                ListTile(
+                  title: Text(l10n.drowerManage),
+                  leading: Icon(Icons.manage_accounts_rounded),
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                ),
+                SizedBox(height: 8),
+                ListTile(
+                  title: Text(l10n.drowerTheme),
+                  leading: Icon(Icons.sunny),
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                ),
+                SizedBox(height: 8),
+                ListTile(
+                  title: Text(l10n.drowerLanguage),
+                  leading: Icon(Icons.language),
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                ),
+                SizedBox(height: 8),
+              ],
+            ),
+          ],
+        ),
+      ),
       body: Padding(
         padding: const EdgeInsets.all(8.0),
         child: Column(

@@ -118,6 +118,42 @@ abstract class AppLocalizations {
   /// **'Notes based on their priority'**
   String get homePageDescription;
 
+  /// No description provided for @drowerHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get drowerHeader;
+
+  /// No description provided for @drowerHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home page'**
+  String get drowerHome;
+
+  /// No description provided for @drowerCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Note'**
+  String get drowerCreate;
+
+  /// No description provided for @drowerManage.
+  ///
+  /// In en, this message translates to:
+  /// **'Mange Note'**
+  String get drowerManage;
+
+  /// No description provided for @drowerTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Theme'**
+  String get drowerTheme;
+
+  /// No description provided for @drowerLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get drowerLanguage;
+
   /// No description provided for @createNoteAppbar.
   ///
   /// In en, this message translates to:

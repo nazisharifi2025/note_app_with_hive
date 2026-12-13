@@ -4,6 +4,8 @@ import 'package:note_app_with_hive/l10n/app_localization.dart';
 import 'package:note_app_with_hive/models/note.dart';
 
 class CreateNote extends StatefulWidget {
+  const CreateNote({super.key});
+
   @override
   State<StatefulWidget> createState() => _CreateNoteState();
 }
@@ -57,16 +59,17 @@ class _CreateNoteState extends State<CreateNote> {
                           hintText: l10n.createNoteTitle,
                         ),
                         validator: (value) {
-                          if (value!.length == 0 && value.isEmpty) {
+                          if (value!.isEmpty && value.isEmpty) {
                             return "title is Required";
                           }
                           if (value.length < 3) {
                             return "title mast be at lest 4 Chars";
                           }
+                          return null;
                         },
                       ),
                       SizedBox(height: 20),
-                      Container(
+                      SizedBox(
                         height: 300,
                         child: TextFormField(
                           controller: content,
