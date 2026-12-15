@@ -5,7 +5,7 @@ import 'package:note_app_with_hive/pages/theme/light_mode.dart';
 class ThemeProvider extends ChangeNotifier {
   ThemeData _themeData = lightMode;
 
-  ThemeData get themedata => _themeData;
+  ThemeData get themeData => _themeData;
 
   bool get isDarkMode => _themeData == darkMode;
 
@@ -14,12 +14,8 @@ class ThemeProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  void toggelTheme() {
-    if (_themeData == lightMode) {
-      _themeData = darkMode;
-    } else {
-      _themeData = lightMode;
-    }
+  void toggleTheme(String value) {
+    _themeData = value == "dark" ? darkMode : lightMode;
     notifyListeners();
   }
 }

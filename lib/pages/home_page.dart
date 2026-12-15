@@ -32,6 +32,7 @@ class _HomePageState extends State<HomePage> {
         title: Text(l10n!.homePageappBar),
       ),
       drawer: Drawer(
+        clipBehavior: Clip.antiAlias,
         child: Column(
           children: [
             Column(
@@ -74,6 +75,12 @@ class _HomePageState extends State<HomePage> {
                   },
                 ),
                 SizedBox(height: 8),
+                PopupMenuButton(
+                  onSelected: (value) {},
+                  itemBuilder: (context) => [
+                    PopupMenuItem(value: "dark", child: Text("Dark")),
+                  ],
+                ),
                 ListTile(
                   title: Text(l10n.drowerLanguage),
                   leading: Icon(Icons.language),
