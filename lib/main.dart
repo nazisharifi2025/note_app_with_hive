@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
+// import 'package:google_fonts/google_fonts.dart';
 import 'package:note_app_with_hive/l10n/app_localization.dart';
 import 'package:note_app_with_hive/models/note.dart';
 import 'package:note_app_with_hive/pages/home_page.dart';
@@ -42,20 +42,20 @@ class MyApp extends StatelessWidget {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      builder: (context, child) {
-        final currentTheme = Theme.of(context);
-        final locale = AppLocalizations.of(context)!.localeName;
-        final isEnglish = locale == "en";
+      // builder: (context, child) {
+      //   final currentTheme = Theme.of(context);
+      //   final locale = AppLocalizations.of(context)!.localeName;
+      //   final isEnglish = locale == "en";
 
-        return Theme(
-          data: currentTheme.copyWith(
-            textTheme: isEnglish
-                ? GoogleFonts.interTextTheme(currentTheme.textTheme)
-                : GoogleFonts.vazirmatnTextTheme(currentTheme.textTheme),
-          ),
-          child: child!,
-        );
-      },
+      //   // return Theme(
+      //   //   // data: currentTheme.copyWith(
+      //   //   //   textTheme: isEnglish
+      //   //   //       ? GoogleFonts.interTextTheme(currentTheme.textTheme)
+      //   //   //       : GoogleFonts.vazirmatnTextTheme(currentTheme.textTheme),
+      //   //   // ),
+      //   //   child: child!,
+      //   // );
+      // },
       // builder: (context, child) {
       //   final locale = AppLocalizations.of(context)!.localeName;
 

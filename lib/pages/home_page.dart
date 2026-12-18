@@ -3,6 +3,8 @@ import 'package:hive_flutter/adapters.dart';
 import 'package:note_app_with_hive/l10n/app_localization.dart';
 import 'package:note_app_with_hive/models/note.dart';
 import 'package:note_app_with_hive/pages/create_note.dart';
+import 'package:note_app_with_hive/pages/theme/theme_provider.dart';
+import 'package:provider/provider.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -76,10 +78,17 @@ class _HomePageState extends State<HomePage> {
                 ),
                 SizedBox(height: 8),
                 PopupMenuButton(
-                  onSelected: (value) {},
+                  onSelected: (value) {
+                    context.read<ThemeProvider>().toggleTheme(value);
+                  },
                   itemBuilder: (context) => [
                     PopupMenuItem(value: "dark", child: Text("Dark")),
+                    PopupMenuItem(value: "light", child: Text("Light")),
                   ],
+                  child: ListTile(
+                    title: Text(l10n.drowerTheme),
+                    leading: Icon(Icons.dark_mode_outlined),
+                  ),
                 ),
                 ListTile(
                   title: Text(l10n.drowerLanguage),
@@ -121,19 +130,7 @@ class _HomePageState extends State<HomePage> {
                 ),
                 itemBuilder: ((context, index) {
                   final currentNote = allNotes[index];
-                  return Container(
-                    width: double.infinity,
-                    height: 40,
-                    decoration: BoxDecoration(
-                      color: Theme.of(context).colorScheme.secondary,
-                      border: Border.all(
-                        color: currentNote.Compleated
-                            ? Colors.green
-                            : Colors.red,
-                        width: 2,
-                      ),
-                      borderRadius: BorderRadius.circular(12),
-                    ),
+                  return Card(
                     child: Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: Column(
