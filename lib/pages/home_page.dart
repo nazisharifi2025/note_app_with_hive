@@ -132,7 +132,8 @@ class _HomePageState extends State<HomePage> {
                   final currentNote = allNotes[index];
                   return Card(
                     child: Padding(
-                      padding: const EdgeInsets.all(8.0),
+                      padding: const EdgeInsets.all(12),
+                      // علاوه کردن پدینک 8
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
