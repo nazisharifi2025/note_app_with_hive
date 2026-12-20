@@ -24,6 +24,8 @@ class _HomePageState extends State<HomePage> {
     });
   }
 
+  int itemsParRow = 2;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -132,8 +134,7 @@ class _HomePageState extends State<HomePage> {
                   final currentNote = allNotes[index];
                   return Card(
                     child: Padding(
-                      padding: const EdgeInsets.all(12),
-                      // علاوه کردن پدینک 8
+                      padding: const EdgeInsets.all(8),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
