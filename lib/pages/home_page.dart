@@ -97,6 +97,7 @@ class _HomePageState extends State<HomePage> {
                   leading: Icon(Icons.language),
                   onTap: () {
                     Navigator.pop(context);
+                    Navigator.pop(context);
                   },
                 ),
                 SizedBox(height: 8),
