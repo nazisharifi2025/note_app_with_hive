@@ -98,6 +98,7 @@ class _HomePageState extends State<HomePage> {
                   onTap: () {
                     Navigator.pop(context);
                     Navigator.pop(context);
+                    Navigator.pop(context);
                   },
                 ),
                 SizedBox(height: 8),
